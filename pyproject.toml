@@ -24,7 +24,7 @@ runpod = [
     "aiohttp>=3.8,<4.0",
 ]
 ssh = [
-    "asyncssh>=2.13,<3.0",
+    "asyncssh>=2.22.0,<3.0",
 ]
 basilica = [
     "basilica-sdk>=0.1.0",
