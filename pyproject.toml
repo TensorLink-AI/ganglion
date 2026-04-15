@@ -18,7 +18,7 @@ dependencies = [
 
 [project.optional-dependencies]
 mcp = [
-    "mcp>=1.0,<2.0",
+    "mcp>=1.27.0,<2.0",
 ]
 runpod = [
     "aiohttp>=3.8,<4.0",
@@ -38,7 +38,7 @@ dev = [
     "pytest-cov>=4.0,<8.0",
     "ruff==0.15.1",
     "mypy>=1.0",
-    "mcp>=1.0,<2.0",
+    "mcp>=1.27.0,<2.0",
 ]
 
 [project.scripts]
